@@ -1,0 +1,60 @@
+{
+  "men": [
+    {
+      "category": "tshirts",
+      "img": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg"
+    },
+    {
+      "category": "jeans",
+      "img": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg"
+    },
+    {
+      "category": "trousers",
+      "img": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg"
+    },
+    {
+      "category": "featured",
+      "img": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/1/6puOEhCo_913a9cbbba864604bbd2aec3823631d9.png"
+    },
+    {
+      "category": "featured",
+      "img": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/1/lRpCVawp_29323b5b99384fd295e6d6ebae538aaf.png"
+    },
+    {
+      "category": "featured",
+      "img": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/1/kKx4yWOY_6f944928940147238b733ecd6ef1704e.png"
+    },
+    {
+      "category": "featured",
+      "img": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2026/JUNE/1/utSANdDL_84551615d153467e9194c3fec990a294.png"
+    },
+    {
+      "category": "brands",
+      "img": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/29/IPgnprit_7284e8b3332b4c56a9221b1e5a442726.png"
+    },
+    {
+      "category": "brands",
+      "img": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/29/EekCMWUy_097dadbef68b4f4f923e063ae27521e0.png"
+    },
+    {
+      "category": "brands",
+      "img": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/29/GwEsbdaM_d89ff8665ed94e648162c3420e98f9fb.png"
+    },
+    {
+      "category": "brands",
+      "img": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/29/Y2bmNhK3_871bf505f2db4b189d4fbf536f041272.png"
+    },
+    {
+      "category": "brands",
+      "img": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/29/aOxgkSiI_5b21e1734804431bb35eeb138fe96f99.png"
+    },
+    {
+      "category": "brands",
+      "img": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/29/Y0mVmROR_1adab857a0974f03962f118c1efca883.png"
+    },
+    {
+      "category": "brands",
+      "img": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/29/K31JQaRo_95ef93bba7b040e397f6b8578337a9d3.png"
+    }
+  ]
+}
