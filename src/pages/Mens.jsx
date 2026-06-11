@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "../style/mens.css";
 import axios from "axios";
+import { Link } from "react-router-dom";
 
 const Mens = () => {
   const [mensdata, setMensdata] = useState(["hhh"]);
@@ -28,7 +29,9 @@ const Mens = () => {
       {mensdata.map((item) => {
         return (
           <div key={item.id} className="MENS-card">
-            <img src={item.img} alt="" height="100%" width="100%"  />
+            <Link to={"/MensPro"}>
+              <img src={item.img} alt="" height="100%" width="100%" />
+            </Link>
           </div>
         );
       })}

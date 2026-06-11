@@ -29,6 +29,13 @@ const Nav = () => {
         <Link to={"/cart"}>
           <button>Cart</button>
         </Link>
+
+
+
+        <Link to={"/Admin/CreatePoduct"}>
+          <button>Admin</button>
+        </Link>
+
       </div>
     </nav>
   );

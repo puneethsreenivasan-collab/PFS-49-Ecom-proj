@@ -3,16 +3,16 @@ import "../style/kids.css";
 import axios from "axios";
 
 const Kids = () => {
- const [mensdata, setMensdata] = useState(["hhh"]);
+ const [kidsdata, setKidsdata] = useState(["hhh"]);
 
-  const URL = "http://localhost:3001/men";
+  const URL = "http://localhost:3001/kids";
 
   const getdata = () => {
     axios
       .get(URL)
       .then((res) => {
         console.log(res.data);
-        setMensdata(res.data);
+        setKidsdata(res.data);
       })
       .catch((err) => {
         console.log(err);
@@ -24,10 +24,10 @@ const Kids = () => {
   }, []);
 
   return (
-    <section className="mens">
-      {mensdata.map((item) => {
+    <section className="kids">
+      {kidsdata.map((item) => {
         return (
-          <div key={item.id} className="MENS-card">
+          <div key={item.id} className="KIDS-card">
             <img src={item.img} alt="" height="100%" width="100%" />
           </div>
         );
